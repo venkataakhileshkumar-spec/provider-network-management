@@ -1,0 +1,13 @@
+provider_id,provider_name,npi,specialty,county,network_status,credentialing_status,contract_effective_date,contract_termination_date
+PRV001,Dr. Alice Monroe,1234567890,Primary Care,Cook,IN_NETWORK,ACTIVE,2023-01-01,
+PRV002,Dr. Ben Carter,1234567891,Pulmonology,Cook,IN_NETWORK,ACTIVE,2022-06-15,
+PRV003,Dr. Priya Rao,1234567892,Cardiology,DuPage,OUT_OF_NETWORK,ACTIVE,2021-03-01,2026-12-31
+PRV004,Dr. James Wu,1234567893,Endocrinology,Cook,IN_NETWORK,PENDING,2024-02-01,
+PRV005,Dr. Nina Volkov,1234567894,Primary Care,Lake,IN_NETWORK,ACTIVE,2020-09-01,
+PRV006,Dr. Omar Farouk,1234567895,Psychiatry,Cook,IN_NETWORK,EXPIRED,2019-01-01,2025-01-01
+PRV007,Dr. Grace Kim,1234567896,Pediatrics,DuPage,IN_NETWORK,ACTIVE,2023-07-01,
+PRV008,Dr. Marcus Bell,1234567897,Primary Care,Will,IN_NETWORK,ACTIVE,2022-01-01,
+PRV009,Dr. Elena Petrova,1234567898,Cardiology,Cook,IN_NETWORK,ACTIVE,2021-11-01,
+PRV010,Dr. Samuel Osei,1234567899,Orthopedics,Lake,OUT_OF_NETWORK,ACTIVE,2020-05-01,
+PRV011,Dr. Julia Chen,1234567800,Primary Care,DuPage,IN_NETWORK,ACTIVE,2024-01-15,
+PRV012,Dr. Hassan Ali,1234567801,Psychiatry,Will,IN_NETWORK,PENDING,2025-09-01,
